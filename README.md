@@ -1,90 +1,76 @@
 <div align="center">
 
-<!-- SECTION G: VISITOR COUNTER -->
-![Profile Views](https://komarev.com/ghpvc/?username=Sravan-tony&color=blueviolet&style=flat-square&label=Profile+Views)
+# Hi, I'm E. Sravan Kumar 👋
 
-<!-- SECTION A: ANIMATED HEADER -->
-# Hi there, I'm E.Sravan kumar! <img src="https://media.giphy.com/media/hvRJCLFzcasr14yMyNe/giphy.gif" width="35px" alt="wave">
+### Robotics Engineer — ROS 2, Autonomous Navigation & Manipulation
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Robotics+Engineer;ROS2+%26+Nav2+Stack+Expert;Humanoids,+AMRs+%26+Cobots)](https://git.io/typing-svg)
+Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/esravankumar6722/)
 
 </div>
 
-<br/>
+## About me
 
-<!-- SECTION B: ABOUT ME -->
-## 👤 About Me
-I'm a highly driven **Robotics Engineer** with 2 years of professional experience specializing in **ROS2**, **Autonomous Navigation**, and complex robotic kinematics. My expertise lies in bringing sophisticated hardware to life, bridging the gap between low-level embedded systems and high-level autonomous planning. I thrive on developing robust solutions for everything from industrial cobots to cutting-edge humanoid platforms.
+Robotics engineer with 2+ years of experience building and deploying ROS 2 systems: autonomous mobile robots with Nav2 and SLAM, a 6-DOF collaborative arm with ros2_control and MoveIt, and reinforcement-learning locomotion for humanoids in NVIDIA Isaac Sim. I like taking a robot from simulation to the real machine.
 
-* 🔭 **Autonomous Navigation & AMRs:** Actively working with Autonomous Mobile Robots, implementing and tuning the **ROS2 Nav2 stack** for robust path planning and obstacle avoidance.
-* 🤖 **Advanced Robotic Platforms:** Hands-on experience developing and controlling the **Unitree G1 humanoid**, the **eb65 6DOF robotic cobot**, and custom 6DOF arms utilizing Hiwonder servos.
-* ⚙️ **Hardware Innovation:** Designing specialized sensor systems, including co-axial hybrid motor encoders with precision sequential disk placement.
+- 🚜 **Now:** Robotics Engineer at Vintillix Global Innovations. I build the ROS 2 navigation and mapping stack for an AMR (LiDAR + IMU, SLAM, Nav2) and took it from prototype to a deployed system.
+- 🦾 **Before:** R&D Engineer at LeapRobots. I built pick-and-place and drawing applications for a 6-DOF Toolbox Robotics EB65 cobot.
+- 🤖 **Also worked with:** Unitree G1 humanoid, custom 6-DOF arms with Hiwonder servos, and a co-axial hybrid motor encoder design.
 
-<br/>
+## Projects
 
-<!-- SECTION C: TECH STACK -->
-## 🛠️ Tech Stack & Skills
+| | Project | What it is |
+|---|---|---|
+| 🏥 | [**Nav2_ws**](https://github.com/Sravan-tony/Nav2_ws) | Autonomous medicine delivery robot in a three-room hospital (Gazebo). Nav2 path planning and obstacle avoidance, SLAM mapping, multi-room delivery and return to home. Python and C++. |
+| 🦾 | [**eb65_ws**](https://github.com/Sravan-tony/eb65_ws) | EB65 6-axis arm with a gripper camera. OpenCV finds the coloured cubes, MoveIt plans, the arm places each cube on a pad. ROS 2 Jazzy + Gazebo. |
+| 🧍 | [**unitee_g1_ws**](https://github.com/Sravan-tony/unitee_g1_ws) | Reinforcement-learning locomotion for the Unitree G1 humanoid: train, play, sim2sim, sim2real. Built on Unitree's legged_gym. |
+| 🦿 | [**panda_arn_ws**](https://github.com/Sravan-tony/panda_arn_ws) | Franka Panda arm in Gazebo with MoveIt 2. |
+| 🚁 | [**drone_ws**](https://github.com/Sravan-tony/drone_ws) | Simulated drone with a keyboard flight controller. |
+| 🐢 | [**turtle_ws**](https://github.com/Sravan-tony/turtle_ws) | Leader-follower navigation in turtlesim: topics, services, timers and a state machine. |
+| 🧭 | [**imu_ws**](https://github.com/Sravan-tony/imu_ws) | Reads an I2C IMU in ROS 2 and shows its orientation on a cube model in RViz. |
 
-### Robotics & Autonomous Systems
-<p align="left">
-  <img src="https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS2" />
-  <img src="https://img.shields.io/badge/Nav2_Stack-FF5722?style=for-the-badge&logo=ros&logoColor=white" alt="Nav2" />
-  <img src="https://img.shields.io/badge/Gazebo-FF8C00?style=for-the-badge&logo=gazebo&logoColor=white" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/AMRs_%26_Cobots-000000?style=for-the-badge&logo=robot&logoColor=white" alt="Cobots" />
-  <img src="https://img.shields.io/badge/Unitree_G1-4B0082?style=for-the-badge&logo=android&logoColor=white" alt="Humanoids" />
-</p>
+<div align="center">
 
-### Programming & Core Logic
-<p align="left">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+<img src="https://raw.githubusercontent.com/Sravan-tony/Nav2_ws/main/medicine_delivery.gif" width="48%" alt="Medicine delivery robot" />
+<img src="https://raw.githubusercontent.com/Sravan-tony/Nav2_ws/main/mapping.gif" width="48%" alt="SLAM mapping" />
+
+</div>
+
+## Skills
+
+**Robotics:** ROS 2 · ros2_control · Nav2 · MoveIt · TF2 · RViz
+**Simulation:** Gazebo · MuJoCo · NVIDIA Isaac Sim · URDF/xacro
+**Navigation and perception:** SLAM · path planning · obstacle avoidance · LiDAR and IMU sensor fusion
+**Manipulation and control:** inverse kinematics · motion planning · trajectory generation · pick-and-place
+**Learning:** reinforcement learning · humanoid locomotion · sim-to-real transfer
+**Languages and tools:** Python · C++ · C · Arduino · Linux · Git · Docker (basics)
+
+<p>
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
+  <img src="https://img.shields.io/badge/Nav2-FF5722?style=for-the-badge&logo=ros&logoColor=white" alt="Nav2" />
+  <img src="https://img.shields.io/badge/MoveIt-2E7D32?style=for-the-badge" alt="MoveIt" />
+  <img src="https://img.shields.io/badge/Gazebo-FF8C00?style=for-the-badge" alt="Gazebo" />
+  <img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="Isaac Sim" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-</p>
-
-### Embedded Hardware & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
-<br/>
+## Education and recognition
 
-<!-- SECTION E: GITHUB STATS -->
-## 📊 GitHub Analytics
+- B.Tech, Electronics and Communication Engineering — JNTU Hyderabad (2024)
+- Diploma, Electronics and Communication Engineering — MIST, Hyderabad (2021)
+- KGR Changemaker of the Year, KG Reddy College of Engineering and Technology (2023–24)
+- Certificates: Embedded AI (Pantech), Embedded Systems (Internshala), IoT (Idealabs FutureTech Ventures), AI Tools (Be10x)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sravan-tony&show_icons=true&theme=tokyonight&hide_border=true" alt="Sravan's GitHub Stats" />
-  <br/>
-  <img src="https://streak-stats.demolab.com/?user=Sravan-tony&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sravan-tony&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-<br/>
-
-<!-- SECTION F: GITHUB TROPHIES -->
-## 🏆 GitHub Trophies
+## GitHub stats
 
 <div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=Sravan-tony&theme=onedark&no-frame=true&margin-w=15" alt="Sravan-tony Trophies" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sravan-tony&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sravan-tony&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
-<br/>
+## Contact
 
-<!-- SECTION H: FOOTER -->
----
-## 🤝 Let's Connect!
-
-<div align="center">
-
-<!-- SECTION D: SOCIAL MEDIA LINKS -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/esravankumar6722/)
-
-<br/>
-<p><i>Pushing the boundaries of autonomous navigation and robotic kinematics, one node at a time. Let's collaborate and build the future of robotics together!</i></p>
-
-</div>
+Find me on [LinkedIn](https://www.linkedin.com/in/esravankumar6722/). Happy to talk about ROS 2, navigation, manipulation and sim-to-real.
