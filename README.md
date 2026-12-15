@@ -5,7 +5,7 @@
 <h1>Hi there, I'm E. Sravan Kumar <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="35px" alt="wave" /></h1>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Robotics+Engineer;ROS+2+%26+Nav2+Stack+Expert;Humanoids,+AMRs+%26+Cobots;Simulation+to+Real+Robot" alt="Robotics Engineer | ROS 2 and Nav2 | Humanoids, AMRs and Cobots" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Robotics+Engineer;ROS+2+%26+Nav2+Stack;Humanoids,+AMRs+%26+Cobots;Simulation+to+Real+Robot" alt="Robotics Engineer | ROS 2 and Nav2 | Humanoids, AMRs and Cobots" />
 </a>
 
 <br/>
