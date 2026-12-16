@@ -89,6 +89,45 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
+## ✦ Embedded systems & AI
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><a href="https://github.com/Sravan-tony/eeg-brain-controlled-robot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=eeg-brain-controlled-robot&theme=tokyonight&hide_border=true&border_radius=10" alt="eeg-brain-controlled-robot" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/driver-drowsiness-detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=driver-drowsiness-detection&theme=tokyonight&hide_border=true&border_radius=10" alt="driver-drowsiness-detection" /></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Sravan-tony/smart-vision-assist"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=smart-vision-assist&theme=tokyonight&hide_border=true&border_radius=10" alt="smart-vision-assist" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/face-recognition-attendance"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=face-recognition-attendance&theme=tokyonight&hide_border=true&border_radius=10" alt="face-recognition-attendance" /></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/Sravan-tony/vehicle-counting-yolov8"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=vehicle-counting-yolov8&theme=tokyonight&hide_border=true&border_radius=10" alt="vehicle-counting-yolov8" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/smart-energy-meter-ml"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=smart-energy-meter-ml&theme=tokyonight&hide_border=true&border_radius=10" alt="smart-energy-meter-ml" /></a></td>
+</tr>
+</table>
+</div>
+
+| Project | What it does |
+|---|---|
+| 🧠 **[eeg-brain-controlled-robot](https://github.com/Sravan-tony/eeg-brain-controlled-robot)** | Robot driven by concentration: EEG headset attention over Bluetooth, ThinkGear parser on Arduino and Raspberry Pi. |
+| 😴 **[driver-drowsiness-detection](https://github.com/Sravan-tony/driver-drowsiness-detection)** | Real-time fatigue alarm from eye and mouth landmarks (MediaPipe), GPIO buzzer on a Pi. |
+| 🦯 **[smart-vision-assist](https://github.com/Sravan-tony/smart-vision-assist)** | Wearable Pi for the visually impaired: object detection with spoken direction cues, OCR text reading. |
+| 🧑‍🎓 **[face-recognition-attendance](https://github.com/Sravan-tony/face-recognition-attendance)** | Contactless attendance with deep face embeddings + SVM and percentage reports. |
+| 🚗 **[vehicle-counting-yolov8](https://github.com/Sravan-tony/vehicle-counting-yolov8)** | Vehicle tracking and line-crossing counts by class and direction (YOLOv8 + ByteTrack). |
+| ⚡ **[smart-energy-meter-ml](https://github.com/Sravan-tony/smart-energy-meter-ml)** | PZEM-004T meter over Modbus RTU on a Pi, with next-hour consumption forecasting. |
+
+<details>
+<summary><b>Project collections (80 projects)</b></summary>
+
+- 🔌 [arduino-projects](https://github.com/Sravan-tony/arduino-projects): 26 Arduino projects, GPIO basics to robots, IoT and Li-Fi
+- 🍓 [raspberry-pi-iot-projects](https://github.com/Sravan-tony/raspberry-pi-iot-projects): 28 Raspberry Pi projects, sensors to computer vision and ROS 2
+- 🤖 [ai-ml-projects](https://github.com/Sravan-tony/ai-ml-projects): 26 AI/ML projects, computer vision, deep learning, NLP, RL
+
+</details>
+
+<br/>
+
 ## ✦ Toolbox
 
 <div align="center">
