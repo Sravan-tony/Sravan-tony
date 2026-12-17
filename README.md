@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D0000,45:E62429,100:F0B323&height=200&section=header&text=E.%20Sravan%20Kumar&fontSize=52&fontColor=FFD76A&fontAlignY=38&animation=twinkling" width="100%" alt="E. Sravan Kumar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0000,50:8B0000,100:C62828&height=200&section=header&text=E.%20Sravan%20Kumar&fontSize=52&fontColor=FFD76A&fontAlignY=38&animation=twinkling" width="100%" alt="E. Sravan Kumar" />
 
 <img src="assets/arc-reactor.svg" width="110" alt="Arc reactor" />
 
@@ -200,6 +200,6 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 *Building robots that leave the simulator, one node at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F0B323,55:E62429,100:6D0000&height=110&section=footer&animation=twinkling" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C62828,50:8B0000,100:2B0000&height=110&section=footer&animation=twinkling" width="100%" alt="" />
 
 </div>
