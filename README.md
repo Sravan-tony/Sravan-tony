@@ -1,26 +1,44 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=E.%20Sravan%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=twinkling" width="100%" alt="E. Sravan Kumar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D0000,45:E62429,100:F0B323&height=200&section=header&text=E.%20Sravan%20Kumar&fontSize=52&fontColor=FFD76A&fontAlignY=38&animation=twinkling" width="100%" alt="E. Sravan Kumar" />
 
-<h1>Hi there, I'm E. Sravan Kumar <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="35px" alt="wave" /></h1>
+<img src="assets/arc-reactor.svg" width="110" alt="Arc reactor" />
+
+<h1>Hi there, I'm E. Sravan Kumar</h1>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=760&height=50&lines=Robotics+Engineer;ROS+2+%26+Nav2+Stack;Humanoids,+AMRs+%26+Cobots;Simulation+to+Real+Robot" alt="Robotics Engineer | ROS 2 and Nav2 | Humanoids, AMRs and Cobots" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=F0B323&center=true&vCenter=true&width=760&height=50&lines=J.A.R.V.I.S.+online;Robotics+Engineer;ROS+2+%26+Nav2+Stack;Humanoids,+AMRs+%26+Cobots;Simulation+to+Real+Robot" alt="Robotics Engineer | ROS 2 and Nav2 | Humanoids, AMRs and Cobots" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Sravan-tony&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Sravan-tony&color=E62429&style=flat-square&label=Profile+Views" alt="Profile views" />
 <br/><br/>
-<a href="https://www.linkedin.com/in/esravankumar6722/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Hyderabad,_India-1a1b27?style=for-the-badge&logo=googlemaps&logoColor=7aa2f7" alt="Hyderabad, India" />
-<img src="https://img.shields.io/badge/Open_to_collaborate-2E7D32?style=for-the-badge" alt="Open to collaborate" />
+<a href="https://www.linkedin.com/in/esravankumar6722/"><img src="https://img.shields.io/badge/LinkedIn-B71C1C?style=for-the-badge&logo=linkedin&logoColor=F0B323" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Hyderabad,_India-1A0505?style=for-the-badge&logo=googlemaps&logoColor=F0B323" alt="Hyderabad, India" />
+<img src="https://img.shields.io/badge/Open_to_collaborate-8B0000?style=for-the-badge&logoColor=F0B323" alt="Open to collaborate" />
 
 </div>
 
 <br/>
 
-## ✦ About
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────────────┐
+│  J.A.R.V.I.S.  ·  SYSTEM ONLINE                      │
+├──────────────────────────────────────────────────────┤
+│  OPERATOR  E. Sravan Kumar                           │
+│  CLASS     Robotics Engineer                         │
+│  STACK     ROS 2 · Nav2 · MoveIt · Isaac Sim         │
+│  BASE      Hyderabad, India                          │
+│  MISSION   Simulation  ──►  Real robot               │
+└──────────────────────────────────────────────────────┘
+```
+
+</div>
+
+## ◉ About
 
 I build robots that work outside the simulator. Over 2+ years I have shipped **ROS 2** systems for autonomous mobile robots (Nav2, SLAM, LiDAR and IMU fusion), 6-DOF collaborative arm manipulation (ros2_control, MoveIt), and reinforcement-learning locomotion for humanoids in NVIDIA Isaac Sim.
 
@@ -49,17 +67,17 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ✦ Featured projects
+## ◉ Featured projects
 
 <div align="center">
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Sravan-tony/Nav2_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=Nav2_ws&theme=tokyonight&hide_border=true&border_radius=10" alt="Nav2_ws" /></a></td>
-<td align="center"><a href="https://github.com/Sravan-tony/eb65_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=eb65_ws&theme=tokyonight&hide_border=true&border_radius=10" alt="eb65_ws" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/Nav2_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=Nav2_ws&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="Nav2_ws" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/eb65_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=eb65_ws&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="eb65_ws" /></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Sravan-tony/unitee_g1_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=unitee_g1_ws&theme=tokyonight&hide_border=true&border_radius=10" alt="unitee_g1_ws" /></a></td>
-<td align="center"><a href="https://github.com/Sravan-tony/panda_arn_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=panda_arn_ws&theme=tokyonight&hide_border=true&border_radius=10" alt="panda_arn_ws" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/unitee_g1_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=unitee_g1_ws&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="unitee_g1_ws" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/panda_arn_ws"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=panda_arn_ws&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="panda_arn_ws" /></a></td>
 </tr>
 </table>
 </div>
@@ -89,21 +107,21 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ✦ Embedded systems & AI
+## ◉ Embedded systems & AI
 
 <div align="center">
 <table>
 <tr>
-<td align="center"><a href="https://github.com/Sravan-tony/eeg-brain-controlled-robot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=eeg-brain-controlled-robot&theme=tokyonight&hide_border=true&border_radius=10" alt="eeg-brain-controlled-robot" /></a></td>
-<td align="center"><a href="https://github.com/Sravan-tony/driver-drowsiness-detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=driver-drowsiness-detection&theme=tokyonight&hide_border=true&border_radius=10" alt="driver-drowsiness-detection" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/eeg-brain-controlled-robot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=eeg-brain-controlled-robot&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="eeg-brain-controlled-robot" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/driver-drowsiness-detection"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=driver-drowsiness-detection&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="driver-drowsiness-detection" /></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Sravan-tony/smart-vision-assist"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=smart-vision-assist&theme=tokyonight&hide_border=true&border_radius=10" alt="smart-vision-assist" /></a></td>
-<td align="center"><a href="https://github.com/Sravan-tony/face-recognition-attendance"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=face-recognition-attendance&theme=tokyonight&hide_border=true&border_radius=10" alt="face-recognition-attendance" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/smart-vision-assist"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=smart-vision-assist&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="smart-vision-assist" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/face-recognition-attendance"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=face-recognition-attendance&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="face-recognition-attendance" /></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Sravan-tony/vehicle-counting-yolov8"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=vehicle-counting-yolov8&theme=tokyonight&hide_border=true&border_radius=10" alt="vehicle-counting-yolov8" /></a></td>
-<td align="center"><a href="https://github.com/Sravan-tony/smart-energy-meter-ml"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=smart-energy-meter-ml&theme=tokyonight&hide_border=true&border_radius=10" alt="smart-energy-meter-ml" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/vehicle-counting-yolov8"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=vehicle-counting-yolov8&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="vehicle-counting-yolov8" /></a></td>
+<td align="center"><a href="https://github.com/Sravan-tony/smart-energy-meter-ml"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Sravan-tony&repo=smart-energy-meter-ml&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" alt="smart-energy-meter-ml" /></a></td>
 </tr>
 </table>
 </div>
@@ -128,35 +146,35 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ✦ Toolbox
+## ◉ Toolbox
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2" />
-<img src="https://img.shields.io/badge/Nav2-FF5722?style=for-the-badge&logo=ros&logoColor=white" alt="Nav2" />
-<img src="https://img.shields.io/badge/MoveIt-2E7D32?style=for-the-badge" alt="MoveIt" />
-<img src="https://img.shields.io/badge/ros2__control-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ros2_control" />
-<img src="https://img.shields.io/badge/SLAM-6A1B9A?style=for-the-badge" alt="SLAM" />
+<img src="https://img.shields.io/badge/ROS_2-B71C1C?style=for-the-badge&logo=ros&logoColor=F0B323" alt="ROS 2" />
+<img src="https://img.shields.io/badge/Nav2-8B0000?style=for-the-badge&logo=ros&logoColor=F0B323" alt="Nav2" />
+<img src="https://img.shields.io/badge/MoveIt-6D1010?style=for-the-badge" alt="MoveIt" />
+<img src="https://img.shields.io/badge/ros2__control-B71C1C?style=for-the-badge&logo=ros&logoColor=F0B323" alt="ros2_control" />
+<img src="https://img.shields.io/badge/SLAM-8B0000?style=for-the-badge" alt="SLAM" />
 <br/>
-<img src="https://img.shields.io/badge/Gazebo-FF8C00?style=for-the-badge" alt="Gazebo" />
-<img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="Isaac Sim" />
-<img src="https://img.shields.io/badge/MuJoCo-0277BD?style=for-the-badge" alt="MuJoCo" />
-<img src="https://img.shields.io/badge/RViz-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="RViz" />
+<img src="https://img.shields.io/badge/Gazebo-6D1010?style=for-the-badge" alt="Gazebo" />
+<img src="https://img.shields.io/badge/Isaac_Sim-B71C1C?style=for-the-badge&logo=nvidia&logoColor=F0B323" alt="Isaac Sim" />
+<img src="https://img.shields.io/badge/MuJoCo-8B0000?style=for-the-badge" alt="MuJoCo" />
+<img src="https://img.shields.io/badge/RViz-6D1010?style=for-the-badge&logo=ros&logoColor=F0B323" alt="RViz" />
 <img src="https://img.shields.io/badge/Reinforcement_Learning-B71C1C?style=for-the-badge" alt="Reinforcement Learning" />
 <br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Python-8B0000?style=for-the-badge&logo=python&logoColor=F0B323" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-6D1010?style=for-the-badge&logo=c%2B%2B&logoColor=F0B323" alt="C++" />
+<img src="https://img.shields.io/badge/C-B71C1C?style=for-the-badge&logo=c&logoColor=F0B323" alt="C" />
+<img src="https://img.shields.io/badge/Arduino-8B0000?style=for-the-badge&logo=arduino&logoColor=F0B323" alt="Arduino" />
+<img src="https://img.shields.io/badge/Linux-6D1010?style=for-the-badge&logo=linux&logoColor=F0B323" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-B71C1C?style=for-the-badge&logo=git&logoColor=F0B323" alt="Git" />
+<img src="https://img.shields.io/badge/Docker-8B0000?style=for-the-badge&logo=docker&logoColor=F0B323" alt="Docker" />
 
 </div>
 
 <br/>
 
-## ✦ Education and recognition
+## ◉ Education and recognition
 
 - 🎓 **B.Tech, Electronics and Communication Engineering**, JNTU Hyderabad (2024)
 - 🎓 **Diploma, Electronics and Communication Engineering**, MIST Hyderabad (2021)
@@ -165,14 +183,14 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ✦ GitHub activity
+## ◉ GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sravan-tony&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sravan-tony&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Sravan-tony&show_icons=true&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sravan-tony&layout=compact&title_color=F0B323&text_color=E8E8E8&icon_color=E62429&bg_color=1A0505&border_color=B71C1C&ring_color=F0B323&hide_border=false&border_radius=10" height="165" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Sravan-tony&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Sravan-tony&background=1A0505&border=B71C1C&stroke=B71C1C&ring=F0B323&fire=E62429&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F0B323&sideLabels=F0B323&dates=BBBBBB&border_radius=10" alt="GitHub streak" />
 
 </div>
 
@@ -182,6 +200,6 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 *Building robots that leave the simulator, one node at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer&animation=twinkling" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F0B323,55:E62429,100:6D0000&height=110&section=footer&animation=twinkling" width="100%" alt="" />
 
 </div>

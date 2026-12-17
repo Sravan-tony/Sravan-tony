@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Arc reactor">
+  <defs>
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#b8f4ff"/>
+      <stop offset="100%" stop-color="#00cfff" stop-opacity="0.15"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="55%" stop-color="#00e5ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="98" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="100" r="92" fill="#0b0b0b" stroke="#F0B323" stroke-width="3"/>
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#B71C1C" stroke-width="4"/>
+  <g stroke="#9ae9ff" stroke-width="3" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="24s" repeatCount="indefinite"/>
+    <line x1="100" y1="22" x2="100" y2="48"/><line x1="100" y1="152" x2="100" y2="178"/>
+    <line x1="22" y1="100" x2="48" y2="100"/><line x1="152" y1="100" x2="178" y2="100"/>
+    <line x1="45" y1="45" x2="63" y2="63"/><line x1="137" y1="137" x2="155" y2="155"/>
+    <line x1="155" y1="45" x2="137" y2="63"/><line x1="63" y1="137" x2="45" y2="155"/>
+  </g>
+  <circle cx="100" cy="100" r="58" fill="none" stroke="#00e5ff" stroke-width="2" stroke-dasharray="6 5" opacity="0.9">
+    <animateTransform attributeName="transform" type="rotate" from="360 100 100" to="0 100 100" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <polygon points="100,56 138,78 138,122 100,144 62,122 62,78" fill="none" stroke="#9ae9ff" stroke-width="3"/>
+  <circle cx="100" cy="100" r="30" fill="url(#core)">
+    <animate attributeName="r" values="28;32;28" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="100" r="11" fill="#ffffff"/>
+</svg>
