@@ -33,12 +33,15 @@
 │  STACK     ROS 2 · Nav2 · MoveIt · Isaac Sim         │
 │  BASE      Hyderabad, India                          │
 │  MISSION   Simulation  ──►  Real robot               │
+│  STATUS    Open to collaborate                       │
 └──────────────────────────────────────────────────────┘
 ```
 
 </div>
 
-## ◉ About
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## ◉ Mission briefing · About
 
 I build robots that work outside the simulator. Over 2+ years I have shipped **ROS 2** systems for autonomous mobile robots (Nav2, SLAM, LiDAR and IMU fusion), 6-DOF collaborative arm manipulation (ros2_control, MoveIt), and reinforcement-learning locomotion for humanoids in NVIDIA Isaac Sim.
 
@@ -46,7 +49,7 @@ I build robots that work outside the simulator. Over 2+ years I have shipped **R
 <tr>
 <td width="50%" valign="top">
 
-**🚜 Now: Robotics Engineer, Vintillix Global Innovations**
+**⚙️ Active deployment: Robotics Engineer, Vintillix Global Innovations**
 *May 2025 – present*
 
 Autonomous mobile robot navigation and mapping with Nav2. Real-time obstacle avoidance and re-planning. Took the stack from prototype to production.
@@ -54,7 +57,7 @@ Autonomous mobile robot navigation and mapping with Nav2. Real-time obstacle avo
 </td>
 <td width="50%" valign="top">
 
-**🦾 Before: R&D Engineer, LeapRobots**
+**🦾 Previous mission: R&D Engineer, LeapRobots**
 *Feb 2024 – Mar 2025*
 
 Pick-and-place and trajectory-drawing applications for a 6-DOF Toolbox Robotics EB65 cobot, using ROS 2, ros2_control and MoveIt.
@@ -67,7 +70,9 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ◉ Featured projects
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## ◉ The armory · Featured robotics projects
 
 <div align="center">
 <table>
@@ -82,7 +87,7 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 </table>
 </div>
 
-| Project | What it does |
+| Suit | Capabilities |
 |---|---|
 | 🏥 **[Nav2_ws](https://github.com/Sravan-tony/Nav2_ws)** | Medicine delivery robot in a three-room hospital (Gazebo): SLAM mapping, Nav2 planning, obstacle avoidance, multi-room delivery, return to home. |
 | 🦾 **[eb65_ws](https://github.com/Sravan-tony/eb65_ws)** | EB65 arm with a gripper camera. OpenCV finds coloured cubes, MoveIt plans, the arm places each one on a pad. |
@@ -97,7 +102,7 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 </div>
 
 <details>
-<summary><b>More experiments</b></summary>
+<summary><b>Prototype vault · More experiments</b></summary>
 
 - 🚁 [drone_ws](https://github.com/Sravan-tony/drone_ws): simulated drone with a keyboard flight controller
 - 🐢 [turtle_ws](https://github.com/Sravan-tony/turtle_ws): leader-follower navigation in turtlesim with a state machine
@@ -107,7 +112,9 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ◉ Embedded systems & AI
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## ◉ The workshop · Embedded systems & AI
 
 <div align="center">
 <table>
@@ -126,7 +133,7 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 </table>
 </div>
 
-| Project | What it does |
+| Suit | Capabilities |
 |---|---|
 | 🧠 **[eeg-brain-controlled-robot](https://github.com/Sravan-tony/eeg-brain-controlled-robot)** | Robot driven by concentration: EEG headset attention over Bluetooth, ThinkGear parser on Arduino and Raspberry Pi. |
 | 😴 **[driver-drowsiness-detection](https://github.com/Sravan-tony/driver-drowsiness-detection)** | Real-time fatigue alarm from eye and mouth landmarks (MediaPipe), GPIO buzzer on a Pi. |
@@ -136,7 +143,7 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 | ⚡ **[smart-energy-meter-ml](https://github.com/Sravan-tony/smart-energy-meter-ml)** | PZEM-004T meter over Modbus RTU on a Pi, with next-hour consumption forecasting. |
 
 <details>
-<summary><b>Project collections (80 projects)</b></summary>
+<summary><b>Component bins · Project collections (80 projects)</b></summary>
 
 - 🔌 [arduino-projects](https://github.com/Sravan-tony/arduino-projects): 26 Arduino projects, GPIO basics to robots, IoT and Li-Fi
 - 🍓 [raspberry-pi-iot-projects](https://github.com/Sravan-tony/raspberry-pi-iot-projects): 28 Raspberry Pi projects, sensors to computer vision and ROS 2
@@ -146,7 +153,9 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ◉ Toolbox
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## ◉ Suit systems · Toolbox
 
 <div align="center">
 
@@ -174,7 +183,9 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ◉ Education and recognition
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## ◉ Academy · Education and recognition
 
 - 🎓 **B.Tech, Electronics and Communication Engineering**, JNTU Hyderabad (2024)
 - 🎓 **Diploma, Electronics and Communication Engineering**, MIST Hyderabad (2021)
@@ -183,7 +194,9 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/>
 
-## ◉ GitHub activity
+<div align="center"><img src="assets/divider.svg" width="100%" alt="" /></div>
+
+## ◉ Telemetry · GitHub activity
 
 <div align="center">
 
@@ -198,7 +211,7 @@ Also hands-on with the Unitree G1 humanoid, custom 6-DOF arms with Hiwonder serv
 
 <br/><br/>
 
-*Building robots that leave the simulator, one node at a time.*
+*J.A.R.V.I.S., run the build.*<br/>*Building robots that leave the simulator, one node at a time.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C62828,50:8B0000,100:2B0000&height=110&section=footer&animation=twinkling" width="100%" alt="" />
 
